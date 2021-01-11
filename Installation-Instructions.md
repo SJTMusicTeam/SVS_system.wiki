@@ -63,7 +63,7 @@ $ cd <SVS_system-root>/tools
 $ make
 ```
 
-The Makefile tries to install ESPnet and all dependencies including PyTorch. You can also specify PyTorch version, for example:
+The Makefile tries to install SVS_system and all dependencies including PyTorch. You can also specify PyTorch version, for example:
 ```
 $ cd <SVS_system-root>/tools
 $ make TH_VERSION=1.3.1
